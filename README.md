@@ -31,7 +31,7 @@ and reconciles results. It is a technical demonstration, **not a client case stu
 production certification, or evidence of quantified savings**.
 
 **First step:** Request a 20-minute fit call at
-[alexzelenski@outlook.com](mailto:alexzelenski@outlook.com). Please describe the
+[zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com). Please describe the
 recurring deliverable, workflow frequency, software and formats, and desired outcome.
 Do not send production credentials or confidential datasets by email before an
 authorized secure data-sharing process is agreed.
