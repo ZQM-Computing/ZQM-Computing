@@ -34,6 +34,6 @@ The [capability statement](../GIS_SERVICE_CAPABILITIES.md) gives a **proposed $2
 
 ## Request a PostGIS review
 
-Contact [alexzelenski@outlook.com](mailto:alexzelenski@outlook.com?subject=PostGIS%20Consulting%20Inquiry) with PostgreSQL/PostGIS versions, general workload, desired outcome, and whether the need is performance, integration or migration. Do not email database credentials or confidential exports.
+Contact [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com?subject=PostGIS%20Consulting%20Inquiry) with PostgreSQL/PostGIS versions, general workload, desired outcome, and whether the need is performance, integration or migration. Do not email database credentials or confidential exports.
 
 *No unauthorized system access, implied production support SLA, or unverified performance guarantee.*

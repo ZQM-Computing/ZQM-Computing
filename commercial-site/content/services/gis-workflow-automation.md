@@ -21,6 +21,6 @@ The [GeoPandas synthetic workflow diagnostic](https://github.com/ZQM-Computing/g
 
 ## Discuss a scoped review
 
-[Request a GIS workflow fit discussion](mailto:alexzelenski@outlook.com?subject=GIS%20Workflow%20Diagnostic). Share a general description of the inputs, outputs, software and frequency, not private datasets or credentials.
+[Request a GIS workflow fit discussion](mailto:zqmcomputing@gmail.com?subject=GIS%20Workflow%20Diagnostic). Share a general description of the inputs, outputs, software and frequency, not private datasets or credentials.
 
 Scope, availability, pricing and any implementation require separate agreement.

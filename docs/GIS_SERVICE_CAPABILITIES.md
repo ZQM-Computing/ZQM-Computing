@@ -75,7 +75,7 @@ client testimonials, signed projects or production guarantees.
 
 ## Contact
 
-For a scoped conversation, email **[alexzelenski@outlook.com](mailto:alexzelenski@outlook.com)**
+For a scoped conversation, email **[zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com)**
 with the recurring workflow, formats/tools, expected output and general
 timeframe. Share sensitive data only after a secure exchange is agreed.
 

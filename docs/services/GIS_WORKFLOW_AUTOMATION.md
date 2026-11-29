@@ -55,6 +55,6 @@ Use QGIS Processing when desktop projects and existing QGIS toolchains dominate.
 
 ## Request an assessment
 
-Email [alexzelenski@outlook.com](mailto:alexzelenski@outlook.com?subject=GIS%20Workflow%20Diagnostic%20Inquiry) with a high-level description of the process, software, frequency and desired output. Do not send credentials, restricted datasets or personal information by ordinary email before a secure exchange is agreed.
+Email [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com?subject=GIS%20Workflow%20Diagnostic%20Inquiry) with a high-level description of the process, software, frequency and desired output. Do not send credentials, restricted datasets or personal information by ordinary email before a secure exchange is agreed.
 
 *Service scope, pricing and availability are proposed, not binding. No certified surveying, professional engineering, or regulatory approval is included.*

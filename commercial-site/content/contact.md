@@ -20,7 +20,7 @@ To assess whether a defined engagement is appropriate, summarize:
 
 **Do not send passwords, access tokens, confidential data exports, protected personal information, or proprietary client datasets through an initial email.** Data sharing, authorization, retention and scope are agreed separately.
 
-[Email a project inquiry](mailto:alexzelenski@outlook.com?subject=ZQM%20Computing%20GIS%20Project%20Inquiry)
+[Email a project inquiry](mailto:zqmcomputing@gmail.com?subject=ZQM%20Computing%20GIS%20Project%20Inquiry)
 
 ## What happens after an inquiry?
 

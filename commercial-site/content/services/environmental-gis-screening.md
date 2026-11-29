@@ -23,4 +23,4 @@ Published wetlands and flood maps are screening indicators, not jurisdictional w
 
 [QGIS dataset QA](https://github.com/ZQM-Computing/qgis-resources/blob/main/docs/DATASET_QA.md) and [GeoPandas synthetic validation](https://github.com/ZQM-Computing/geopandas-cookbook/blob/main/docs/workflow-diagnostic.md) demonstrate reusable data-quality approaches, not site-specific conclusions.
 
-[Request a preliminary screening discussion](mailto:alexzelenski@outlook.com?subject=Preliminary%20GIS%20Screening). Confirm region, authorized data, deliverables and contracting before exchanging restricted information.
+[Request a preliminary screening discussion](mailto:zqmcomputing@gmail.com?subject=Preliminary%20GIS%20Screening). Confirm region, authorized data, deliverables and contracting before exchanging restricted information.

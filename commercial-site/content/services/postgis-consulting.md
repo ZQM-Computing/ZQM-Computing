@@ -19,6 +19,6 @@ A defined migration discovery can inventory spatial tables, identify key/CRS/geo
 
 See the [PostGIS operations runbook](https://github.com/ZQM-Computing/postgis-cookbook/blob/main/docs/production-runbook.md) and [migration discovery template](https://github.com/ZQM-Computing/postgis-cookbook/blob/main/docs/migration-discovery.md). They are reference materials, not claims of client migrations or guaranteed performance improvements.
 
-[Request a PostGIS assessment](mailto:alexzelenski@outlook.com?subject=PostGIS%20review). Do not transmit database credentials or protected exports.
+[Request a PostGIS assessment](mailto:zqmcomputing@gmail.com?subject=PostGIS%20review). Do not transmit database credentials or protected exports.
 
 All work is subject to a written scope, appropriate permissions and available capacity.

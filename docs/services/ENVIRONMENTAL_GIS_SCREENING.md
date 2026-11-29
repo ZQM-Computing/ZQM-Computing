@@ -32,6 +32,6 @@ These are technical reference resources; they do not certify a particular site's
 
 ## Request a preliminary GIS screening
 
-Email [alexzelenski@outlook.com](mailto:alexzelenski@outlook.com?subject=Preliminary%20GIS%20Screening%20Inquiry) with the general region, decision being informed, desired layers and deliverable format. Agree on authorized data exchange, licensing and scope before sending nonpublic parcel/customer information.
+Email [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com?subject=Preliminary%20GIS%20Screening%20Inquiry) with the general region, decision being informed, desired layers and deliverable format. Agree on authorized data exchange, licensing and scope before sending nonpublic parcel/customer information.
 
 *Screening scope and pricing require separate written agreement. This page does not offer a professional regulatory, surveying, environmental-assessment or engineering opinion.*
