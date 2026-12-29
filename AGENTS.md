@@ -4,7 +4,7 @@
 - Repository: `ZQM-Computing/ZQM-Computing`
 - Brand context: ZQM Computing; verify actual ownership for shared or legacy components.
 - Visibility at installation: public.
-- Repository role: ZQM Computing repository. Establish its actual purpose and canonical ownership from README, source tree, ADRs, and current consumers before changing behavior or interfaces.
+- Repository role: Public ZQM Computing organization overview and portfolio index; describes the Computing mission, dual-brand boundary, and pointers to geospatial cookbooks, Observatory, and service-scope documentation.
 
 ## Institutional context
 This is a public repository: include only approved public information. Do not copy private institutional records, client data, internal architecture, private endpoints, or operational details here. Request authorized context from the owner if nonpublic decisions are needed.
@@ -25,3 +25,8 @@ This is a public repository: include only approved public information. Do not co
 - Confirm scope and behavior from current source, not the repository name alone.
 - Update docs/provenance when interfaces, schemas, datasets, procedures, or public claims change.
 - Report outcome, evidence, blockers, and next action.
+
+## Repository-specific operating boundaries
+- Treat the README as a public portfolio/organization surface. Keep Computing services and Labs game offers distinct; do not imply that shared branding creates shared repository ownership or data access.
+- Public claims about Observatory, consulting services, coverage, conformance, and production readiness must be checked against current source and dated evidence before publication.
+- Do not add private Wiki links, Project Volusia details, client information, internal infrastructure identifiers, or credentials to this public repository.
