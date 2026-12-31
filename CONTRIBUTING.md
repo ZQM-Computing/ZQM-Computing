@@ -1,6 +1,6 @@
 # Contributing to ZQM Computing
 
-Thank you for your interest in contributing to ZQM Computing — quest packs, game design, and interactive experiences.
+Thank you for your interest in contributing to ZQM Computing — open-source geospatial cookbooks, patterns, and tooling.
 
 ## How to Contribute
 
@@ -9,6 +9,8 @@ Thank you for your interest in contributing to ZQM Computing — quest packs, ga
 3. Commit your changes (`git commit -m 'Add your feature'`)
 4. Push to the branch (`git push origin feature/your-feature`)
 5. Open a Pull Request
+
+Automated checks in this repository do not run on pull requests from forks. A maintainer reviews fork contributions first and runs checks through a maintainer-controlled path when appropriate, so a fork pull request with no checks is expected rather than a sign that it was overlooked. Please do not ask for workflow runs to be approved before that review.
 
 ## Code Standards
 
@@ -31,4 +33,4 @@ Open an issue or discussion in the repository.
 
 ---
 
-*Part of the [ZQM Computing](https://github.com/ZQM-Computing) ecosystem — quest packs, game design, and interactive experiences.*
+*Part of the [ZQM Computing](https://github.com/ZQM-Computing) ecosystem — open-source geospatial cookbooks, patterns, and tooling.*
