@@ -88,3 +88,8 @@ ZQM Computing is maintained by a solo maintainer. Repository maturity and review
 ---
 
 *Play more. Plan less.*
+
+
+## ZQM maintainer workflow
+
+ZQM maintainers and authorized agents must complete an institutional-governance pre-flight before every work unit and a post-flight after every outcome, including research, planning, audits, implementation, no-change, blocked, and deferred work. If required context is unavailable, affected work is blocked. The private institutional source is intentionally not linked from this public repository. Material changes use branches and pull requests; this notice does not authorize merges or deployments.
